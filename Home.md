@@ -32,7 +32,7 @@
 - 🏷️ Make the organisation's `_PEP` naming conventions discoverable at the point of need.
 - 📚 Keep guidance close to the repository, release process, and engineering audit trail.
 
-## ✅ Why Approve This
+## ✅ Uses
 
 - **Low operating cost:** Uses existing GitHub Discussions, Actions, and the repository.
 - **Controlled scope:** Responds only to one configured Discussion.
