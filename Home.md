@@ -83,6 +83,14 @@ flowchart LR
 		R --> G[💬 GraphQL reply]
 		G --> D
 ```
+In this bot:
+
+-A user comments in the pinned Discussion.
+-GitHub Actions runs the Python responder.
+-The responder gets an answer from the knowledge base.
+-gh api graphql sends the mutation.
+-GitHub posts the answer as a threaded reply.
+
 
 ## ⚙️ Implementation
 
